@@ -1,15 +1,18 @@
-# Hi, I'm David Ruthish Kiran 👋
+# David Ruthish Kiran
 
-**Student & aspiring developer** learning to build useful products with Python and the web.
+**Aspiring Software Developer | Python & Web Development**
 
-## About Me
+I am a student developer focused on building practical applications and strengthening my foundations in programming, web development, and software engineering.
 
-- 🌱 Currently learning Python, JavaScript, and modern web development
-- 💻 Interested in building practical projects and strengthening my fundamentals
-- 🤝 Open to learning, collaboration, and beginner-friendly opportunities
-- 🎯 Goal: grow from small projects to full-stack applications
+## Areas of Interest
 
-## Tech Stack
+- Full-stack web development
+- Python application development
+- JavaScript-based interfaces
+- Git and collaborative software development
+- Practical projects that solve real-world problems
+
+## Technical Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -17,18 +20,18 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## GitHub Stats
+## Development Activity
 
 <div align="center">
 
-![David's GitHub stats](https://github-readme-stats.vercel.app/api?username=davidruthishkiran-jpg&show_icons=true&theme=tokyonight&hide_border=true)
+![David's GitHub stats](https://github-readme-stats.vercel.app/api?username=davidruthishkiran-jpg&show_icons=true&theme=transparent&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=davidruthishkiran-jpg&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=davidruthishkiran-jpg&layout=compact&theme=transparent&hide_border=true)
 
 </div>
 
 ## Connect
 
-- GitHub: [@davidruthishkiran-jpg](https://github.com/davidruthishkiran-jpg)
+[![GitHub](https://img.shields.io/badge/GitHub-davidruthishkiran--jpg-181717?style=for-the-badge&logo=github)](https://github.com/davidruthishkiran-jpg)
 
-> Thanks for visiting my profile! Feel free to explore my repositories and follow my learning journey.
+I welcome opportunities to learn, collaborate, and contribute to meaningful projects.
